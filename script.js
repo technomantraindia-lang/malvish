@@ -277,7 +277,7 @@ document.addEventListener('DOMContentLoaded', () => {
       num: '01',
       title: 'Unrivalled<br>Expertise',
       desc: 'Decades of collective chemical mastery and specialized processing, enabling reliable, high-purity solutions for global industries.',
-      image: 'assets/pillar-facility.jpg',
+      image: 'assets/factory-reactor.png',
       iconSvg: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="pillar-detail-svg">
         <path d="M9 3H15M10 3V8.5L5.2 18C4.5 19.3 5.4 21 7 21H17C18.6 21 19.5 19.3 18.8 18L14 8.5V3" stroke="#C57A22" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M7 16H17" stroke="#C57A22" stroke-width="1.8" stroke-linecap="round"/>
@@ -287,7 +287,7 @@ document.addEventListener('DOMContentLoaded', () => {
       num: '02',
       title: 'New-Edge<br>Technology',
       desc: 'State-of-the-art distillation towers, glass-lined reactors, and automated QA/QC testing labs operating in Saykha GIDC, Bharuch.',
-      image: 'assets/about-refinery.jpg',
+      image: 'assets/factory-boiler.png',
       iconSvg: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="pillar-detail-svg">
         <circle cx="12" cy="12" r="3" stroke="#C57A22" stroke-width="1.8"/>
         <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" stroke="#C57A22" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -341,7 +341,7 @@ document.addEventListener('DOMContentLoaded', () => {
       num: '07',
       title: 'Asset<br>Optimization',
       desc: 'Continuous operational refinement, energy recovery systems, and automated predictive maintenance ensuring maximum efficiency.',
-      image: 'assets/about-hero.png',
+      image: 'assets/factory-cooling-tower.png',
       iconSvg: `<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="pillar-detail-svg">
         <path d="M3 3V21H21" stroke="#C57A22" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M7 14L11 9L15 13L21 6" stroke="#C57A22" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>

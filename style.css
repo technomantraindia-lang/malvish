@@ -916,8 +916,8 @@ h1, h2, h3, h4, h5, h6 {
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1fr 1.15fr;
-  gap: 70px;
+  grid-template-columns: 0.9fr 1.25fr;
+  gap: 56px;
   align-items: center;
 }
 
@@ -952,7 +952,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .title-line-amber {
   color: var(--color-amber-gold);
-  font-weight: 500;
+  font-weight: 700;
 }
 
 .about-description {
@@ -974,26 +974,48 @@ h1, h2, h3, h4, h5, h6 {
   position: relative;
   width: 100%;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
+  padding-top: 12px;
+  padding-bottom: 58px;
+}
+
+.about-visual-glow {
+  position: absolute;
+  top: -42px;
+  right: 72px;
+  width: 430px;
+  height: 430px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 44%,
+    rgba(162, 214, 250, 0.54) 0%,
+    rgba(196, 229, 252, 0.34) 48%,
+    rgba(255, 255, 255, 0) 74%
+  );
+  pointer-events: none;
+  z-index: 0;
 }
 
 .about-arch-frame {
-  width: 82%;
-  height: 480px;
-  border-top-left-radius: 200px;
-  border-top-right-radius: 36px;
-  border-bottom-left-radius: 36px;
-  border-bottom-right-radius: 36px;
+  width: 71%;
+  height: 505px;
+  border-top-left-radius: 112px;
+  border-top-right-radius: 22px;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
+  border: 6px solid #FFFFFF;
   overflow: hidden;
   position: relative;
-  box-shadow: 0 20px 45px rgba(11, 29, 51, 0.1);
+  z-index: 2;
+  background-color: #E8F3FC;
+  box-shadow: 0 24px 56px rgba(15, 45, 80, 0.13);
 }
 
 .about-arch-image {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: left center;
   transition: transform var(--transition-slow);
 }
 
@@ -1009,30 +1031,54 @@ h1, h2, h3, h4, h5, h6 {
   height: 100%;
   background: linear-gradient(
     135deg,
-    rgba(11, 29, 51, 0.05) 0%,
+    rgba(11, 29, 51, 0.03) 0%,
     rgba(255, 255, 255, 0) 100%
   );
   pointer-events: none;
 }
 
-/* Overlapping Modern Feature Card */
+/* Overlapping Modern Feature Card (Top Right) */
 .about-feature-card {
   position: absolute;
   right: 0;
-  top: 50%;
-  transform: translateY(-50%);
-  width: 340px;
-  background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  top: 34px;
+  width: 318px;
+  background: #FFFFFF;
   border-radius: 24px;
-  padding: 28px 24px;
-  box-shadow: 0 18px 50px rgba(11, 29, 51, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.9);
+  padding: 24px 26px;
+  box-shadow: 0 18px 48px rgba(11, 29, 51, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.98);
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 17px;
   z-index: 10;
+}
+
+/* Secondary Overlapping Image Frame (Bottom Right) */
+.about-secondary-frame {
+  position: absolute;
+  right: 48px;
+  bottom: 0;
+  width: 332px;
+  height: 266px;
+  border-radius: 30px;
+  border: 6px solid #FFFFFF;
+  overflow: hidden;
+  box-shadow: 0 22px 52px rgba(11, 29, 51, 0.14);
+  background-color: #EEF4FA;
+  z-index: 9;
+}
+
+.about-secondary-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform var(--transition-slow);
+}
+
+.about-secondary-frame:hover .about-secondary-image {
+  transform: scale(1.03);
 }
 
 .feature-item {
@@ -1187,14 +1233,14 @@ h1, h2, h3, h4, h5, h6 {
 .who-we-are-section {
   position: relative;
   padding: 105px 0 120px;
-  background-color: #FFFFFF;
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 80%, #F4F9FE 100%);
   overflow: hidden;
 }
 
 .who-we-are-grid {
   display: grid;
-  grid-template-columns: 1.08fr 1fr;
-  gap: 70px;
+  grid-template-columns: 0.95fr 1.12fr;
+  gap: 64px;
   align-items: center;
 }
 
@@ -1246,42 +1292,35 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .arch-backdrop-layer.arch-outer {
-  top: 0;
-  right: -14px;
-  width: 90%;
+  top: 4px;
+  left: 48px;
+  width: 82%;
   height: 98%;
-  background: #E8EEF5;
-  border-top-left-radius: 210px;
-  border-top-right-radius: 36px;
-  border-bottom-left-radius: 28px;
-  border-bottom-right-radius: 28px;
+  background: linear-gradient(135deg, rgba(190, 224, 250, 0.52) 0%, rgba(226, 242, 254, 0.25) 100%);
+  border-top-left-radius: 175px;
+  border-top-right-radius: 40px;
+  border-bottom-left-radius: 40px;
+  border-bottom-right-radius: 40px;
   z-index: 1;
 }
 
 .arch-backdrop-layer.arch-middle {
-  top: 10px;
-  right: -6px;
-  width: 88%;
-  height: 97%;
-  background: #D5E2F0;
-  border-top-left-radius: 195px;
-  border-top-right-radius: 32px;
-  border-bottom-left-radius: 26px;
-  border-bottom-right-radius: 26px;
-  z-index: 2;
+  display: none;
 }
 
 /* Main Arch Frame */
 .arch-main-frame {
   position: relative;
-  width: 86%;
-  height: 490px;
-  border-top-left-radius: 180px;
-  border-top-right-radius: 28px;
-  border-bottom-left-radius: 24px;
-  border-bottom-right-radius: 24px;
+  width: 84%;
+  height: 495px;
+  border-top-left-radius: 165px;
+  border-top-right-radius: 38px;
+  border-bottom-left-radius: 38px;
+  border-bottom-right-radius: 38px;
+  border: 6px solid #FFFFFF;
   overflow: hidden;
-  box-shadow: 0 20px 50px rgba(11, 29, 51, 0.12);
+  background-color: #E8F3FC;
+  box-shadow: 0 24px 56px rgba(15, 45, 80, 0.13);
   z-index: 3;
 }
 
@@ -1305,7 +1344,7 @@ h1, h2, h3, h4, h5, h6 {
   height: 100%;
   background: linear-gradient(
     135deg,
-    rgba(11, 29, 51, 0.04) 0%,
+    rgba(11, 29, 51, 0.03) 0%,
     rgba(255, 255, 255, 0) 100%
   );
   pointer-events: none;
@@ -1314,14 +1353,14 @@ h1, h2, h3, h4, h5, h6 {
 /* Floating Overlapping Stat Card */
 .floating-est-card {
   position: absolute;
-  top: 35px;
+  top: 32px;
   left: 0;
-  width: 235px;
+  width: 230px;
   background: #FFFFFF;
-  border-radius: 20px;
-  padding: 26px 24px;
-  box-shadow: 0 18px 45px rgba(11, 29, 51, 0.12);
-  border: 1px solid rgba(11, 29, 51, 0.05);
+  border-radius: 22px;
+  padding: 28px 26px;
+  box-shadow: 0 20px 50px rgba(11, 29, 51, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.95);
   z-index: 10;
   display: flex;
   flex-direction: column;
@@ -1335,26 +1374,26 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .est-icon-box {
-  width: 44px;
-  height: 44px;
-  margin-bottom: 12px;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 14px;
   display: flex;
   align-items: center;
   justify-content: flex-start;
 }
 
 .est-svg-icon {
-  width: 40px;
-  height: 40px;
+  width: 36px;
+  height: 36px;
 }
 
 .est-label {
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 2px;
+  letter-spacing: 2.2px;
   text-transform: uppercase;
-  color: #728498;
-  margin-bottom: 2px;
+  color: #556477;
+  margin-bottom: 4px;
 }
 
 .est-year {
@@ -1363,12 +1402,21 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-primary-navy);
   line-height: 1.05;
   letter-spacing: -0.02em;
-  margin-bottom: 6px;
+  margin-bottom: 10px;
+}
+
+.est-divider {
+  display: block;
+  width: 52px;
+  height: 2px;
+  background-color: #C57A22;
+  border-radius: 2px;
+  margin-bottom: 12px;
 }
 
 .est-desc {
-  font-size: 13px;
-  color: #64748B;
+  font-size: 13.5px;
+  color: #475569;
   line-height: 1.45;
   font-weight: 500;
 }
@@ -3348,12 +3396,18 @@ h1, h2, h3, h4, h5, h6 {
     width: 100%;
     max-width: 700px;
     margin: 0 auto;
+    padding-bottom: 0;
+    gap: 20px;
+  }
+
+  .about-visual-glow {
+    display: none;
   }
 
   .about-arch-frame {
     width: 100%;
     height: 380px;
-    border-top-left-radius: 140px;
+    border-top-left-radius: 90px;
   }
 
   .who-we-are-visual-wrap {
@@ -3375,6 +3429,14 @@ h1, h2, h3, h4, h5, h6 {
     transform: none;
     width: 100%;
     margin-top: -50px;
+  }
+
+  .about-secondary-frame {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    height: 280px;
   }
 
   /* Products Responsive */
@@ -3966,7 +4028,12 @@ h1, h2, h3, h4, h5, h6 {
 
   .about-arch-frame {
     height: 300px;
-    border-top-left-radius: 90px;
+    border-top-left-radius: 70px;
+  }
+
+  .about-secondary-frame {
+    height: 230px;
+    border-radius: 22px;
   }
 
   .arch-main-frame {
