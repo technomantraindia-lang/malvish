@@ -198,7 +198,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     };
 
-    if (arrowBtn) {
+    if (arrowBtn && arrowBtn.getAttribute('href') === '#quote') {
       arrowBtn.addEventListener('click', handleProductSelect);
     }
   });
@@ -444,6 +444,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const productSelectDropdown = document.getElementById('productSelect');
   if (productViewBtns.length > 0) {
     productViewBtns.forEach((btn) => {
+      if (btn.getAttribute('href') !== '#quote') return;
       btn.addEventListener('click', (e) => {
         e.preventDefault();
         const productName = btn.getAttribute('data-product');
@@ -510,4 +511,14 @@ document.addEventListener('DOMContentLoaded', () => {
       }, 3500);
     }
   };
+
+  // 13. Make entire product cards clickable to open Product Details page
+  document.addEventListener('click', (e) => {
+    const card = e.target.closest('.product-item-card, .product-card');
+    if (!card || e.target.closest('a, button')) return;
+    const detailLink = card.querySelector('a[href*="product-details.html"]');
+    if (detailLink) {
+      window.location.href = detailLink.getAttribute('href');
+    }
+  });
 });

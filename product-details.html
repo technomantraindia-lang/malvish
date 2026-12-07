@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Specifications — MALVIS INDUSTRIES</title>
+  <meta name="description"
+    content="Detailed chemical specifications, assay, packaging, and industrial applications for Malvis Industries' bromine and specialty chemical products.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="assets/Malvis Logo_Final.png">
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar-header" id="navbar">
+    <div class="nav-container">
+
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo" aria-label="MALVIS INDUSTRIES Homepage">
+        <img src="assets/headerlogo2.png" alt="MALVIS INDUSTRIES - The Chemistry of Being Alive" class="brand-logo-img">
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="about.html" class="nav-link">About Us</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="products.html" class="nav-link active dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+              <span>Products</span>
+              <svg class="dropdown-chevron" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+
+            <!-- Mega Dropdown Menu -->
+            <div class="nav-dropdown-menu">
+              <div class="dropdown-inner">
+                <div class="dropdown-header-banner">
+                  <div class="dropdown-banner-copy">
+                    <span class="dropdown-eyebrow">OUR CHEMICAL PORTFOLIO</span>
+                    <h4 class="dropdown-banner-title">High-Purity Bromine &amp; Core Solutions</h4>
+                  </div>
+                  <a href="products.html" class="dropdown-all-link">
+                    <span>View Full Catalog</span>
+                    <svg viewBox="0 0 16 16" fill="none" class="dropdown-arrow-svg">
+                      <path d="M3 8H13M9 4L13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    </svg>
+                  </a>
+                </div>
+
+                <div class="dropdown-categories-grid">
+                  <a href="product-details.html?product=liquid-bromine" class="dropdown-cat-card">
+                    <div class="dropdown-cat-text">
+                      <h5 class="dropdown-cat-name">Liquid Bromine</h5>
+                      <p class="dropdown-cat-desc">99.5% Min Assay, Pharma &amp; Industrial</p>
+                    </div>
+                  </a>
+                  <a href="product-details.html?product=hydrobromic-acid-48" class="dropdown-cat-card">
+                    <div class="dropdown-cat-text">
+                      <h5 class="dropdown-cat-name">Hydrobromic Acid (HBr) 48%</h5>
+                      <p class="dropdown-cat-desc">High-Purity Aqueous HBr Solution</p>
+                    </div>
+                  </a>
+                  <a href="product-details.html?product=sodium-bromide" class="dropdown-cat-card">
+                    <div class="dropdown-cat-text">
+                      <h5 class="dropdown-cat-name">Sodium Bromide (NaBr)</h5>
+                      <p class="dropdown-cat-desc">Min. 99% Powder &amp; 45% Min. Solution</p>
+                    </div>
+                  </a>
+                  <a href="product-details.html?product=n-butyl-bromide" class="dropdown-cat-card">
+                    <div class="dropdown-cat-text">
+                      <h5 class="dropdown-cat-name">N-Butyl &amp; N-Propyl Bromide</h5>
+                      <p class="dropdown-cat-desc">99% Min GC Purity Intermediates</p>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="quality.html" class="nav-link">Quality &amp; Sustainability</a>
+          </li>
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link">Contact Us</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Header Action CTA Button -->
+      <div class="nav-cta-wrapper">
+        <a href="#quote" class="btn-quote" id="openQuoteModalBtn">
+          <span>Get a Quote</span>
+          <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.16663 10H15.8333" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M10.8333 5L15.8333 10L10.8333 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Product Details Header & Breadcrumb -->
+    <section class="pd-hero-section">
+      <div class="products-page-container">
+        <nav class="pd-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="pd-bc-sep">/</span>
+          <a href="products.html">Products</a>
+          <span class="pd-bc-sep">/</span>
+          <span class="pd-bc-current" id="pdBreadcrumbName">Liquid Bromine</span>
+        </nav>
+
+        <div class="pd-hero-grid">
+          <!-- Left: Product Visual & Packaging Card -->
+          <div class="pd-visual-col">
+            <div class="pd-image-card">
+              <img src="assets/prod-liquid-bromine.jpg" alt="Liquid Bromine" class="pd-main-img" id="pdProductImg" />
+            </div>
+
+            <div class="pd-packaging-card">
+              <div class="pd-packaging-header">
+                <div class="pd-packaging-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path
+                      d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                    <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                    <line x1="12" y1="22.08" x2="12" y2="12" />
+                  </svg>
+                </div>
+                <h3 class="pd-packaging-title">Packaging &amp; Handling</h3>
+              </div>
+              <p class="pd-packaging-text" id="pdPackagingText"></p>
+            </div>
+          </div>
+
+          <!-- Right: Product Overview, Quick Badges, & Technical Specs Table -->
+          <div class="pd-info-col">
+            <div class="about-eyebrow">
+              <span class="eyebrow-line"></span>
+              <span class="eyebrow-text" id="pdCategoryEyebrow">LIQUID BROMINE &amp; CORE PRODUCTS</span>
+            </div>
+
+            <h1 class="pd-title" id="pdProductName">Liquid Bromine</h1>
+            <p class="pd-summary" id="pdProductSummary"></p>
+
+            <!-- Quick Key Badges -->
+            <div class="pd-badges-row" id="pdBadgesRow"></div>
+
+            <!-- Action Buttons -->
+            <div class="pd-actions-row">
+              <a href="#quote" class="btn-primary" id="pdRequestQuoteBtn">
+                <span>Request a Quote</span>
+                <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4.16663 10H15.8333" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                  <path d="M10.8333 5L15.8333 10L10.8333 15" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a href="products.html" class="btn-secondary pd-back-btn">
+                <span>&larr; All Products</span>
+              </a>
+            </div>
+
+            <!-- Technical Specifications Card -->
+            <div class="pd-specs-card">
+              <div class="pd-specs-header">
+                <h2 class="pd-specs-title">Technical Specifications</h2>
+                <div class="pd-variant-tabs" id="pdVariantTabs" style="display: none;"></div>
+              </div>
+              <div class="pd-specs-table-wrap">
+                <table class="pd-specs-table">
+                  <thead>
+                    <tr>
+                      <th>Parameter</th>
+                      <th>Specification</th>
+                    </tr>
+                  </thead>
+                  <tbody id="pdSpecsTbody"></tbody>
+                </table>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Applications & Industries -->
+    <section class="pd-applications-section">
+      <div class="products-page-container">
+        <div class="pd-section-header">
+          <div class="about-eyebrow">
+            <span class="eyebrow-line"></span>
+            <span class="eyebrow-text">INDUSTRIAL APPLICATIONS</span>
+          </div>
+          <h2 class="pd-section-title">Key Applications &amp; Sectors</h2>
+        </div>
+
+        <div class="pd-applications-grid" id="pdApplicationsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Related Core Products -->
+    <section class="pd-related-section">
+      <div class="products-page-container">
+        <div class="category-section-header">
+          <div class="about-eyebrow">
+            <span class="eyebrow-line"></span>
+            <span class="eyebrow-text">EXPLORE MORE</span>
+          </div>
+          <a href="products.html" class="view-all-link">
+            <span>View All Products</span>
+            <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4.16663 10H15.8333" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <path d="M10.8333 5L15.8333 10L10.8333 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="products-catalog-grid pd-related-grid" id="pdRelatedGrid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-cta-strip">
+      <div class="footer-container">
+        <div class="footer-cta-card">
+          <div class="footer-cta-text">
+            <h3 class="footer-cta-title">Need Technical Data Sheets or <span class="title-amber">Bulk Supply?</span></h3>
+            <p class="footer-cta-desc">Direct ISO Tank deliveries, custom specifications, and COA documentation tailored
+              to your industry requirements.</p>
+          </div>
+          <div class="footer-cta-actions">
+            <a href="#quote" class="btn-primary btn-footer-cta" id="footerGetQuoteBtn">
+              <span>Request Quotation</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4.16663 10H15.8333" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <path d="M10.8333 5L15.8333 10L10.8333 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="mailto:info@malvisindustries.com" class="btn-outline-light">
+              <span>Email Specialists</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-main">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <div class="footer-col footer-col-brand">
+            <a href="index.html" class="footer-logo" aria-label="MALVIS INDUSTRIES Homepage">
+              <img src="assets/Malvis Logo_Final.png" alt="MALVIS INDUSTRIES - The Chemistry of Being Alive"
+                class="footer-logo-img">
+            </a>
+            <p class="footer-about-text">
+              Established in 2019, Malvis Industries is a premier manufacturer of high-purity Liquid Bromine, bromine
+              derivatives, and advanced chemical intermediates serving global industries.
+            </p>
+            <div class="footer-badges">
+              <span class="f-badge">ISO &amp; QHSE Compliant</span>
+              <span class="f-badge">Zero-Defect QA/QC</span>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-heading">Core Products</h4>
+            <ul class="footer-links">
+              <li><a href="product-details.html?product=liquid-bromine">Liquid Bromine</a></li>
+              <li><a href="product-details.html?product=hydrobromic-acid-48">Hydrobromic Acid (HBr) 48%</a></li>
+              <li><a href="product-details.html?product=hbr-acetic-acid-33">HBr in Acetic Acid 33%</a></li>
+              <li><a href="product-details.html?product=sodium-bromide">Sodium Bromide (NaBr)</a></li>
+              <li><a href="product-details.html?product=n-butyl-bromide">N-Butyl Bromide</a></li>
+              <li><a href="product-details.html?product=n-octyl-bromide">N-Octyl Bromide</a></li>
+              <li><a href="product-details.html?product=n-pentyl-bromide">N-Pentyl Bromide</a></li>
+              <li><a href="product-details.html?product=n-propyl-bromide">N-Propyl Bromide</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="quality.html">Quality &amp; Sustainability</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-col-contact">
+            <h4 class="footer-heading">Contact &amp; Locations</h4>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-label">Manufacturing Plant</span>
+                <p class="contact-text">Plot No. C-25/2, Saykha GIDC, Saykha, Dist: Bharuch, Gujarat – 392140, INDIA</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-label">Direct Phone</span>
+                <p class="contact-text">
+                  <a href="tel:+919213503609">+91 92135 03609</a> / <a href="tel:+918000395586">+91 80003 95586</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-label">Email Communications</span>
+                <p class="contact-text">
+                  <a href="mailto:info@malvisindustries.com">info@malvisindustries.com</a><br>
+                  <a href="mailto:sales@malvisindustries.com">sales@malvisindustries.com</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-container">
+        <div class="footer-bottom-flex">
+          <p class="footer-copyright">
+            © 2026 <strong>MALVIS INDUSTRIES</strong>. All Rights Reserved.
+          </p>
+          <div class="footer-legal-links">
+            <a href="#">Privacy Policy</a>
+            <span class="legal-dot">•</span>
+            <a href="#">Terms of Service</a>
+            <span class="legal-dot">•</span>
+            <a href="#">QHSE Policy</a>
+            <span class="legal-dot">•</span>
+            <a href="#">Technical Data Sheets (TDS)</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Get a Quote Modal -->
+  <div class="modal-backdrop" id="quoteModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close quote modal">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" />
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <div class="about-eyebrow">
+          <span class="eyebrow-line"></span>
+          <span class="eyebrow-text">REQUEST A QUOTE</span>
+        </div>
+        <h3 class="modal-title" id="modalTitle">Partner With Malvis Industries</h3>
+        <p class="modal-desc">
+          Specify your chemical grade, quantity and shipping requirements. Our technical sales team will reply within 24
+          hours.
+        </p>
+      </div>
+
+      <form class="modal-form" id="quoteForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" name="fullName" placeholder="e.g. Dr. Rajesh Patel" required />
+          </div>
+          <div class="form-group">
+            <label for="companyName">Company / Organization *</label>
+            <input type="text" id="companyName" name="companyName" placeholder="e.g. Apex Pharma Labs" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Business Email *</label>
+            <input type="email" id="email" name="email" placeholder="name@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="productSelect">Product of Interest *</label>
+            <select id="productSelect" name="product" required>
+              <option value="" disabled selected>Select a chemical solution...</option>
+              <optgroup label="Liquid Bromine & Core Products">
+                <option value="Liquid Bromine (Pharma & Industrial)">Liquid Bromine (Pharma & Industrial Grade)</option>
+                <option value="Hydrobromic Acid (HBr) 48%">Hydrobromic Acid (HBr) 48%</option>
+                <option value="HBr in Acetic Acid 33%">HBr in Acetic Acid 33%</option>
+                <option value="Sodium Bromide (NaBr)">Sodium Bromide (NaBr)</option>
+                <option value="N-Butyl Bromide">N-Butyl Bromide</option>
+                <option value="N-Octyl Bromide">N-Octyl Bromide</option>
+                <option value="N-Pentyl Bromide">N-Pentyl Bromide</option>
+                <option value="N-Propyl Bromide">N-Propyl Bromide</option>
+              </optgroup>
+              <optgroup label="Custom Manufacturing">
+                <option value="Custom Specialty Synthesis">Custom Specialty Synthesis / Contract Manufacturing</option>
+              </optgroup>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="volume">Estimated Volume</label>
+            <select id="volume" name="volume">
+              <option value="Trial / Lab Sample (< 100 kg)">Trial / Lab Sample (&lt; 100 kg)</option>
+              <option value="Commercial Drum (1 - 5 MT)">Commercial Drum (1 - 5 MT)</option>
+              <option value="Full Truckload (10 - 20 MT)">Full Truckload (10 - 20 MT)</option>
+              <option value="ISO Tank Container Bulk (> 20 MT)">ISO Tank Container Bulk (&gt; 20 MT)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message &amp; Specifications</label>
+          <textarea id="message" name="message" rows="3"
+            placeholder="Specify purity, grade (Pharma, Industrial), delivery port, or custom requests..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary modal-submit-btn">
+          <span>Submit Quote Request</span>
+          <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.16663 10H15.8333" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M10.8333 5L15.8333 10L10.8333 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+      </form>
+
+      <div class="quote-success-message" id="quoteSuccess" style="display: none;">
+        <div class="success-icon">✓</div>
+        <h4>Thank You!</h4>
+        <p>Your request has been received. Our technical team will reach out with a detailed quotation and certificate
+          of analysis shortly.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="product-data.js"></script>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const catalog = window.MALVIS_PRODUCTS || {};
+      const params = new URLSearchParams(window.location.search);
+      const slug = params.get('product') || 'liquid-bromine';
+      const product = catalog[slug] || catalog['liquid-bromine'];
+      if (!product) return;
+
+      document.title = `${product.name} — MALVIS INDUSTRIES`;
+      document.getElementById('pdBreadcrumbName').textContent = product.name;
+      document.getElementById('pdCategoryEyebrow').textContent = product.category;
+      document.getElementById('pdProductName').textContent = product.name;
+      document.getElementById('pdProductSummary').textContent = product.summary;
+      document.getElementById('pdPackagingText').textContent = product.packaging;
+
+      const imgEl = document.getElementById('pdProductImg');
+      imgEl.src = product.image;
+      imgEl.alt = product.imageAlt;
+
+      // Render Quick Badges
+      const badgesRow = document.getElementById('pdBadgesRow');
+      badgesRow.innerHTML = product.badges.map(b => `
+        <div class="pd-badge-item">
+          <span class="pd-badge-label">${b.label}</span>
+          <span class="pd-badge-value">${b.value}</span>
+        </div>
+      `).join('');
+
+      // Render Specs Table (supports variants like Powder / Solution)
+      const specsTbody = document.getElementById('pdSpecsTbody');
+      const variantTabs = document.getElementById('pdVariantTabs');
+
+      const renderSpecs = (rows) => {
+        specsTbody.innerHTML = rows.map(row => `
+          <tr>
+            <td class="pd-spec-param">${row.parameter}</td>
+            <td class="pd-spec-val">${row.value}</td>
+          </tr>
+        `).join('');
+      };
+
+      if (product.variants && product.variants.length > 0) {
+        variantTabs.style.display = 'flex';
+        variantTabs.innerHTML = product.variants.map((v, idx) => `
+          <button type="button" class="pd-variant-btn ${idx === 0 ? 'active' : ''}" data-variant-idx="${idx}">
+            ${v.label}
+          </button>
+        `).join('');
+        renderSpecs(product.variants[0].specs);
+
+        variantTabs.querySelectorAll('.pd-variant-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            variantTabs.querySelectorAll('.pd-variant-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            const idx = parseInt(btn.getAttribute('data-variant-idx'), 10);
+            renderSpecs(product.variants[idx].specs);
+          });
+        });
+      } else {
+        renderSpecs(product.specs);
+      }
+
+      // Render Applications Grid
+      const appsGrid = document.getElementById('pdApplicationsGrid');
+      appsGrid.innerHTML = product.applications.map(app => `
+        <div class="pd-app-card">
+          <div class="pd-app-dot"></div>
+          <h3 class="pd-app-title">${app.title}</h3>
+          <p class="pd-app-desc">${app.desc}</p>
+        </div>
+      `).join('');
+
+      // Render 3 Related Products
+      const relatedGrid = document.getElementById('pdRelatedGrid');
+      const related = Object.values(catalog).filter(p => p.slug !== product.slug).slice(0, 3);
+      relatedGrid.innerHTML = related.map(rel => `
+        <div class="product-item-card">
+          <div class="product-img-wrap">
+            <img src="${rel.image}" alt="${rel.imageAlt}" class="product-item-img" />
+          </div>
+          <div class="product-item-body">
+            <h3 class="product-item-name">${rel.name}</h3>
+            <a href="product-details.html?product=${rel.slug}" class="btn-product-view">
+              <span>View Product</span>
+              <svg viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      `).join('');
+
+      // Pre-select product in Quote Modal when clicking Request a Quote
+      const quoteBtn = document.getElementById('pdRequestQuoteBtn');
+      if (quoteBtn) {
+        quoteBtn.addEventListener('click', () => {
+          const select = document.getElementById('productSelect');
+          if (select && product.quoteValue) {
+            select.value = product.quoteValue;
+          }
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>
